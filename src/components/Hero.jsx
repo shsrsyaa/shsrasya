@@ -46,14 +46,8 @@ export const Hero = () => {
               <span className="flex items-center gap-1.5 text-white font-medium">
                 <MapPin className="w-3.5 h-3.5 text-white shrink-0" />
                 <span>{MY_PROFILE.location}</span>
-                <span className="text-zinc-400">(Origin: {MY_PROFILE.origin})</span>
+                <span className="text-zinc-400">({MY_PROFILE.origin})</span>
               </span>
-              <span aria-hidden="true" className="text-zinc-700">·</span>
-              <span>Web Applications</span>
-              <span aria-hidden="true" className="text-zinc-700">·</span>
-              <span>Frontend Development</span>
-              <span aria-hidden="true" className="text-zinc-700">·</span>
-              <span>Information Systems</span>
             </div>
 
           </div>
@@ -80,9 +74,6 @@ export const Hero = () => {
                     </div>
                   </div>
                   <div className="min-w-0">
-                    <span className="text-[10px] uppercase font-bold text-zinc-400 tracking-wider block">
-                      Founder &amp; Principal
-                    </span>
                     <h2 className="text-base font-extrabold text-white font-display truncate">
                       {MY_PROFILE.fullName}
                     </h2>
@@ -107,10 +98,10 @@ export const Hero = () => {
                 {/* Focus Badges */}
                 <div className="pt-1 flex flex-wrap gap-2 text-xs">
                   <span className="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-zinc-300 font-medium">
-                    Web App Development
+                    Software Development
                   </span>
                   <span className="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-zinc-300 font-medium">
-                    UI/UX Prototyping
+                    UI/UX and Front-end Engineer
                   </span>
                   <span className="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-zinc-300 font-medium">
                     Operational
