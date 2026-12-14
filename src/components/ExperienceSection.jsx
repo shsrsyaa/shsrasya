@@ -52,11 +52,8 @@ export const ExperienceSection = () => {
         
         {/* Header */}
         <ScrollReveal className="max-w-2xl mb-10">
-          <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-zinc-400 mb-2">
-            <span>Track Record &amp; Leadership</span>
-          </div>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold font-display tracking-tight text-white leading-tight">
-            Field Operations &amp; <span className="silver-text">Leadership</span><span className="text-white">.</span>
+            Operational &amp; <span className="silver-text">Event</span><span className="text-white">.</span>
           </h2>
         </ScrollReveal>
 
@@ -127,7 +124,7 @@ export const ExperienceSection = () => {
         {/* Organizational Experience Timeline */}
         <div className="border-t border-white/10 pt-12 space-y-6">
           <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-zinc-400 mb-2">
-            <span>Leadership History</span>
+            <span>History</span>
           </div>
           <h3 className="text-2xl font-extrabold font-display text-white tracking-tight">
             Institutional Experience &amp; Impact
