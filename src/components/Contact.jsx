@@ -33,9 +33,6 @@ export const Contact = () => {
         
         {/* Header */}
         <ScrollReveal className="max-w-2xl">
-          <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-zinc-400 mb-2">
-            <span>Direct Engagement</span>
-          </div>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold font-display tracking-tight text-white leading-tight">
             Connect &amp; <span className="silver-text">Initiate</span><span className="text-white">.</span>
           </h2>
@@ -63,9 +60,6 @@ export const Contact = () => {
                         </p>
                       </div>
                     </div>
-                    <span className="text-[10px] text-zinc-400 uppercase font-bold px-2 py-0.5 rounded bg-white/10 border border-white/10">
-                      Verified
-                    </span>
                   </div>
                 </div>
 
@@ -83,7 +77,7 @@ export const Contact = () => {
                     ) : (
                       <>
                         <Copy className="w-3.5 h-3.5 text-zinc-300" />
-                        <span>Copy Email</span>
+                        <span>Copy</span>
                       </>
                     )}
                   </button>
@@ -112,16 +106,13 @@ export const Contact = () => {
                       </div>
                       <div>
                         <h3 className="text-sm font-extrabold font-display text-white">
-                          Instagram Direct
+                          Instagram 
                         </h3>
                         <p className="text-[11px] text-zinc-400">
                           @shsrsyaa
                         </p>
                       </div>
                     </div>
-                    <span className="text-[10px] text-zinc-400 uppercase font-bold px-2 py-0.5 rounded bg-white/10 border border-white/10">
-                      Active
-                    </span>
                   </div>
                 </div>
 
@@ -134,7 +125,7 @@ export const Contact = () => {
                     className="w-full py-2.5 px-3 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 backdrop-blur-md text-xs font-bold text-white flex items-center justify-center gap-2 transition-all cursor-pointer"
                   >
                     <Instagram className="w-3.5 h-3.5 text-white" />
-                    <span>Follow &amp; Message</span>
+                    <span>Follow</span>
                     <ArrowUpRight className="w-3.5 h-3.5 text-zinc-400" />
                   </a>
                 </div>
@@ -156,14 +147,8 @@ export const Contact = () => {
                         <h3 className="text-sm font-extrabold font-display text-white">
                           LinkedIn Profile
                         </h3>
-                        <p className="text-[11px] text-zinc-400">
-                          Professional Network
-                        </p>
                       </div>
                     </div>
-                    <span className="text-[10px] text-zinc-400 uppercase font-bold px-2 py-0.5 rounded bg-white/10 border border-white/10">
-                      Network
-                    </span>
                   </div>
                 </div>
 
@@ -176,7 +161,7 @@ export const Contact = () => {
                     className="w-full py-2.5 px-3 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 backdrop-blur-md text-xs font-bold text-white flex items-center justify-center gap-2 transition-all cursor-pointer"
                   >
                     <Linkedin className="w-3.5 h-3.5 text-white" />
-                    <span>Connect Profile</span>
+                    <span>Connect</span>
                     <ArrowUpRight className="w-3.5 h-3.5 text-zinc-400" />
                   </a>
                 </div>
@@ -195,13 +180,8 @@ export const Contact = () => {
               </div>
               <div className="space-y-1">
                 <div className="flex items-center gap-2 text-xs font-bold text-white">
-                  <span>Base of Operations &amp; Study</span>
-                  <span className="text-zinc-500">·</span>
-                  <span className="text-zinc-300 text-xs font-medium">Surabaya (ITS Sukolilo) / Bali</span>
-                </div>
-                <p className="text-xs text-zinc-400">
-                  Institut Teknologi Sepuluh Nopember, Surabaya · Origin: Semarapura, Bali, Indonesia. Available for remote collaboration worldwide.
-                </p>
+                  <span>ITS, Surabaya</span>
+                </div>               
               </div>
             </div>
 
