@@ -87,7 +87,7 @@ export const Hero = () => {
                       {MY_PROFILE.fullName}
                     </h2>
                     <p className="text-xs text-zinc-400 font-medium">
-                      Known as {MY_PROFILE.callName} ITS Information Systems
+                      Known as {MY_PROFILE.callName} 
                     </p>
                   </div>
                 </div>
@@ -96,11 +96,11 @@ export const Hero = () => {
                 <div className="grid grid-cols-2 gap-3">
                   <div className="p-3 rounded-xl bg-white/5 border border-white/10">
                     <div className="text-lg font-extrabold text-white tracking-tight tabular-nums">2+ Terms</div>
-                    <div className="text-[11px] text-zinc-400 font-medium">Field Operations Staff</div>
+                    <div className="text-[11px] text-zinc-400 font-medium">Operations Staff</div>
                   </div>
                   <div className="p-3 rounded-xl bg-white/5 border border-white/10">
                     <div className="text-lg font-extrabold text-white tracking-tight tabular-nums">900+</div>
-                    <div className="text-[11px] text-zinc-400 font-medium">Campus Crowd Managed</div>
+                    <div className="text-[11px] text-zinc-400 font-medium">Event Attendees Managed</div>
                   </div>
                 </div>
 
@@ -113,7 +113,7 @@ export const Hero = () => {
                     UI/UX Prototyping
                   </span>
                   <span className="px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-zinc-300 font-medium">
-                    Field Logistics
+                    Operational
                   </span>
                 </div>
 
