@@ -5,7 +5,6 @@ export const MY_PROFILE = {
   fullName: 'I P. G. Divy Sahasrasya',
   name: 'Rasya',
   callName: 'Rasya',
-  title: 'Information System - Digital Innovation',
   role: 'Frontend Engineering, Rapid Prototyping & Operations',
   institution: 'Institut Teknologi Sepuluh Nopember (ITS)',
   location: 'Surabaya, Indonesia',
@@ -221,7 +220,7 @@ export const MY_EDUCATION = [
   {
     institution: 'Institut Teknologi Sepuluh Nopember (ITS)',
     location: 'Surabaya, Indonesia',
-    degree: 'B.Sc. in Information Systems, Digital Innovation',
+    degree: 'Information Systems',
     period: '2026 – Present',
     description: 'Undergraduate study focused on information systems architecture, digital product development, rapid prototyping, technology entrepreneurship, and user-centered design.'
   },
