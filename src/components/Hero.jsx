@@ -29,9 +29,6 @@ export const Hero = () => {
               <h1 className="text-4xl sm:text-6xl lg:text-7xl font-extrabold font-display tracking-tight text-white leading-[1.05] text-balance max-w-2xl">
                 Hi! I'm <span className="silver-text">Rasya</span><span className="text-white">.</span>
               </h1>
-              <p className="text-sm sm:text-base font-bold text-zinc-300 tracking-tight">
-                Information Systems | Digital Innovation
-              </p>
             </div>
 
             {/* Identity & Real Bio */}
